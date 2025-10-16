@@ -13,6 +13,21 @@ export class Kata {
     }
 
     public findShortestPath(cornMaze: Array<Array<string>>): Array<Point> {
-        return []; // No path found
+        let solution = new Array<Point>();
+        // code to find start (S) and end (E) points
+        let start: Point | null = null;
+        let end: Point | null = null;
+        
+        for (let r = 0; r < cornMaze.length; r++) {
+            for (let c = 0; c < cornMaze[r].length; c++) {
+                if (cornMaze[r][c] === 'S') {
+                    start = [r, c];
+                }
+                if (cornMaze[r][c] === 'E') {
+                    end = [r, c];
+                }
+            }
+        }
+        return solution; // No path found
     }
 }
